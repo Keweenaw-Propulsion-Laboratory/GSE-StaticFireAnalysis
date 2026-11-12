@@ -70,7 +70,7 @@ avg_chamber_pressure = mean(chamber_burn);
 total_impulse_net = trapz(t_burn_f, f_burn_net);
 total_impulse_raw = trapz(t_burn_f, f_burn_raw);
 
-% Further combustion analysis
+% Unit conversions
 max_chamber_p_psi = max_chamber_p * 14.5038;
 max_tank_p_psi = max_tank_p * 14.5038;
 avg_chamber_pressure_psi = avg_chamber_pressure * 14.5038;
@@ -78,6 +78,7 @@ avg_tank_pressure_psi = avg_tank_pressure * 14.5038;
 avg_chamber_pressure_pa = avg_chamber_pressure * 100000;
 avg_tank_pressure_pa = avg_tank_pressure * 100000;
 
+% Further combustion analysis
 avg_force_net_N = avg_force_net * 4.44822;
 avg_force_raw_N = avg_force_raw * 4.44822;
 total_impulse_net_Ns = total_impulse_net * 4.44822;
